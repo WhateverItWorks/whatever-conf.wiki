@@ -1,0 +1,1 @@
+I will keep this updated for everyone to view our hetzner server auction storage health.
