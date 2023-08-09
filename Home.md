@@ -1,1 +1,1 @@
-Welcome to the whatever-conf wiki!
+The WhateverItWorks Open-Source Server Configurations Files.
