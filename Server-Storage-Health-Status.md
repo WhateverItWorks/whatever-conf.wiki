@@ -1,4 +1,6 @@
-I will keep this updated for everyone to view our hetzner server auction storage health.
+I will keep this updated for everyone to view our ```hetzner server auction storage health```.
+
+### /dev/sda (8.00 TB)
 
 ```
 smartctl 7.1 2019-12-30 r5022 [x86_64-linux-5.4.0-155-generic] (local build)
